@@ -10,7 +10,7 @@ deps: node-deps
 node-deps: node_modules/
 
 node_modules/: package.json
-	npm install
+	npm ci
 
 publish:
 	npm publish
